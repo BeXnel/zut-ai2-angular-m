@@ -7,71 +7,17 @@
 .new-task {
   display: flex;
   flex-wrap: wrap;
-  align-items: end;
+  align-items: flex-start;
   gap: 1rem;
   margin-bottom: 1.5rem;
-  padding: 1rem;
-  background: #fff;
-  border: 1px solid #dce3d0;
-  border-left: 4px solid #e6ff55;
 }
 
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-  flex: 1 1 140px;
+.new-task mat-form-field {
+  flex: 1 1 180px;
 }
 
-.form-group:has(.btn) {
-  flex: 0 0 auto;
-}
-
-.form-group label {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: #555;
-}
-
-.form-control {
-  padding: 0.55rem 0.75rem;
-  border: 1px solid #cfd8c4;
-  background: #fafcfa;
-  font: inherit;
-  color: #222;
-}
-
-.form-control:focus {
-  outline: 2px solid #91db3d;
-  outline-offset: 1px;
-  border-color: #91db3d;
-}
-
-.form-control:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-}
-
-.btn {
-  padding: 0.55rem 1.1rem;
-  border: none;
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.btn-primary {
-  background: #91db3d;
-  color: #1a2a0a;
-}
-
-.btn-primary:hover:not(:disabled) {
-  background: #7fc92f;
-}
-
-.btn-primary:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
+.new-task button {
+  margin-top: 0.35rem;
 }
 
 .tasks {
@@ -80,56 +26,12 @@
   gap: 0.75rem;
 }
 
-.task {
-  display: grid;
-  grid-template-columns: 1fr auto auto;
-  align-items: center;
-  gap: 1rem;
-  padding: 0.875rem 1rem;
-  background: #fff;
-  border: 1px solid #dce3d0;
-  border-left: 4px solid #91db3d;
-  transition: opacity 0.2s ease;
-}
-
-.task.completed {
+.tasks mat-card.completed {
   opacity: 0.55;
-  border-left-color: #c5d4b0;
 }
 
-.task.completed .title {
+.tasks mat-card.completed mat-card-title {
   text-decoration: line-through;
-  color: #777;
-  font-weight: 500;
-}
-
-.task.completed .deadline {
-  color: #999;
-}
-
-.title {
-  font-size: 1rem;
-  font-weight: 600;
-  color: #222;
-  transition: color 0.2s ease;
-}
-
-.deadline {
-  font-size: 0.875rem;
-  color: #666;
-  white-space: nowrap;
-}
-
-.actions input[type="checkbox"] {
-  width: 1.15rem;
-  height: 1.15rem;
-  accent-color: #91db3d;
-  cursor: pointer;
-}
-
-.btn-secondary {
-  background: #e6ff55;
-  color: #1a2a0a;
 }
 
 .bulk-actions {

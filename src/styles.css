@@ -1,11 +1,3 @@
-body {
-    background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=55757");
-    font-family: Arial, sans-serif;
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
 header {
     background-color: #e6ff55;
     padding: 1rem;
@@ -18,3 +10,6 @@ footer {
     bottom: 0;
     width: 100%;
 }
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

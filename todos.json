@@ -1,18 +1,25 @@
 {
   "todos": [
     {
-      "title": "First Task",
-      "deadline": "2030-01-01",
+      "id": "1",
+      "title": "Hello World",
+      "deadline": "1900-01-01",
       "completed": true,
-      "archived": true,
-      "id": "MyEs4F-I8y0"
+      "archived": false
     },
     {
-      "title": "Nowe zadanie",
-      "deadline": "2026-12-15",
+      "id": "2",
+      "title": "Hello Again World",
+      "deadline": "2000-01-01",
       "completed": true,
-      "archived": true,
-      "id": "VUHaml5aDgg"
+      "archived": true
+    },
+    {
+      "id": "3",
+      "title": "Hello Again World 2",
+      "deadline": "2000-01-01",
+      "completed": false,
+      "archived": false
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
